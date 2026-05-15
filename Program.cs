@@ -31,7 +31,7 @@ app.MapStaticAssets();
 
 app.MapControllerRoute(
     name: "default",
-    pattern: "{controller=Jogos}/{action=Index}")
+    pattern: "{controller=Jogo}/{action=Index}")
     .WithStaticAssets();
 
 

@@ -5,7 +5,7 @@ namespace JOGO_MVC.Repositories
 {
     public class JogoRepository
     {
-        private readonly JogoDBContext? _context;
+        private readonly JogoDBContext _context;
 
         public JogoRepository(JogoDBContext context)
         {
@@ -15,6 +15,23 @@ namespace JOGO_MVC.Repositories
         public List<Jogos> ObterJogos()
         {
             return _context.Jogos.ToList();
+        }
+
+        public void Adicionar(Jogos j)
+        {
+            _context.Jogos.Add(j);
+            _context.SaveChanges();
+        }
+
+        public void Remover(Jogos j)
+        {
+            _context.Jogos.Remove(j);
+            _context.SaveChanges();
+        }
+
+        public Jogos BuscarPorId(int id)
+        {
+            return _context.Jogos.FirstOrDefault(j => j.Id == id);
         }
     }
 }

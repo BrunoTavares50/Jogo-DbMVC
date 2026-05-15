@@ -1,7 +1,9 @@
+@model List<Jogos>
+
 <body>
     <h1>Jogos</h1>
 
-    <a href="">Novo jogo</a>
+    <a asp-controller="Jogo" asp-action="Cadastro">Novo jogo</a>
 
     <table>
         <thead>
@@ -21,7 +23,7 @@
         </thead>
 
         <tbody>
-            <tr>
+            @* <tr>
                 <td>Minecraft</td>
                 <td>Jogo de construção e sobrevivência em mundo gerado proceduralmente.</td>
                 <td>2011</td>
@@ -35,7 +37,29 @@
                 <td>
                     <button>Excluir</button>
                 </td>
-            </tr>
+            </tr>*@
+            @foreach (Jogos j in Model)
+            {
+                <tr>
+                    <td>@j.Titulo</td>
+                    <td>@j.Descricao</td>
+                    <td>@j.Nota</td>
+                    <td>@j.Ano</td>
+                    <td>@j.Comentario</td>
+                    <td>@j.Preco</td>
+                    <td>@j.Desenvolvedor</td>
+                    <td>@j.Plataforma</td>
+                    <td>@j.Idioma</td>
+                    <td>@j.TamanhoGB</td>
+                    <td>
+                        <form asp-action="Remover" asp-controller="Jogo" method="post">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="id" value="@j.Id" />
+                            <button type="submit">Excluir</button>
+                        </form>
+                    </td>
+                </tr>
+            }
         </tbody>
     </table>
 </body>

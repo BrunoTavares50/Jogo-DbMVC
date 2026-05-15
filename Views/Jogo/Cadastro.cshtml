@@ -1,0 +1,49 @@
+<body>
+    <h1>Cadastrar Jogo</h1>
+
+    <form action="" method="post"> 
+        <div>
+            <label for="">Título</label>
+            <input type="text" name="titulo" required>
+        </div>
+        <div>
+            <label for="">Descricao</label>
+            <input type="text" name="descricao">
+        </div>
+        <div>
+            <label for="">Ano</label>
+            <input type="number" name="ano" required>
+        </div>
+        <div>
+            <label for="">Nota</label>
+            <input type="text" name="nota" required>
+        </div>
+        <div>
+            <label for="">Comentario</label>
+            <input type="text" name="comentario">
+        </div>
+        <div>
+            <label for="">Preço</label>
+            <input type="text" name="preco">
+        </div>
+        <div>
+            <label for="">Desenvolvedor</label>
+            <input type="text" name="desenvolvedor">
+        </div>
+        <div>
+            <label for="">Plataforma</label>
+            <input type="text" name="plataforma">
+        </div>
+        <div>
+            <label for="">Idioma</label>
+            <input type="text" name="idioma">
+        </div>
+        <div>
+            <label for="">TamanhoGB</label>
+            <input type="text" name="tamanhoGB">
+        </div>
+        <button type="submit">Salvar</button>
+    </form>
+    
+    <a asp-controller="Jogo" asp-action="Index">Voltar</a>
+</body>
