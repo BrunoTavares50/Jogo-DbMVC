@@ -29,6 +29,15 @@ namespace JOGO_MVC.Repositories
             _context.SaveChanges();
         }
 
+        public void Atualizar(Jogos j)
+        {
+            var novoObj = _context.Jogos.FirstOrDefault(x => x.Id == j.Id);
+
+            novoObj.Titulo = j.Titulo;
+            
+            _context.SaveChanges();
+        }
+
         public Jogos BuscarPorId(int id)
         {
             return _context.Jogos.FirstOrDefault(j => j.Id == id);

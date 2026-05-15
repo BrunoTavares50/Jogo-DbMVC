@@ -440,6 +440,7 @@ obj/Debug/net10.0/JOGO-MVC.GeneratedMSBuildEditorConfig.editorconfig
 
 [additionalFiles]
 Views/Jogo/
+ Atualizar.cshtml
  Cadastro.cshtml
  Index.cshtml
 Views/
@@ -449,6 +450,7 @@ Views/
 
 [dynamicFiles]
 Views/Jogo/
+ Atualizar.cshtml
  Cadastro.cshtml
  Index.cshtml
 Views/

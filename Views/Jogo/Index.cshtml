@@ -56,6 +56,7 @@
                             @Html.AntiForgeryToken()
                             <input type="hidden" name="id" value="@j.Id" />
                             <button type="submit">Excluir</button>
+                            <a asp-controller="Jogo" asp-action="Atualizar" asp-route-id="@j.Id">Editar</a>
                         </form>
                     </td>
                 </tr>

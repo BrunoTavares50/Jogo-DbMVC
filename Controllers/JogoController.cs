@@ -56,5 +56,25 @@ namespace JOGO_MVC.Controllers
             _repository.Remover(jogo);
             return RedirectToAction("Index");
         }
+
+        // GET — só busca e exibe o form
+        [HttpGet]
+        public IActionResult Atualizar(int id)
+        {
+            var jogo = _repository.BuscarPorId(id);
+
+            if (jogo == null)
+                return NotFound();
+
+            return View(jogo); // ← só retorna a view, sem atualizar nada
+        }
+
+        // POST — aqui sim salva as alterações
+        [HttpPost]
+        public IActionResult Editar(Jogos jogo)
+        {
+            _repository.Atualizar(jogo);
+            return RedirectToAction("Index");
+        }
     }
 }

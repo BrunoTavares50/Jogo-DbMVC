@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JOGO-MVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e459655700b66bc1338aefe9808de1be938cf7de")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d021657212b3f51b05a1e4c8634f2b8ed9e7131f")]
 [assembly: System.Reflection.AssemblyProductAttribute("JOGO-MVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JOGO-MVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

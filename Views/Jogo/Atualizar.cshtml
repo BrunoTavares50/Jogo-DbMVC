@@ -1,0 +1,58 @@
+@model JOGO_MVC.Models.Jogos
+
+<body>
+    <h1>Atualizar Jogo</h1>
+
+    <form asp-action="Editar" asp-controller="Jogo" method="post">
+        @Html.AntiForgeryToken()
+
+        @* Id escondido — essencial para o update funcionar *@
+        <input type="hidden" asp-for="Id" />
+
+        <div>
+            <label asp-for="Titulo">Título</label>
+            <input asp-for="Titulo" type="text" required />
+        </div>
+        <div>
+            <label asp-for="Descricao">Descrição</label>
+            <input asp-for="Descricao" type="text" />
+        </div>
+        <div>
+            <label asp-for="Ano">Ano</label>
+            <input asp-for="Ano" type="number" required />
+        </div>
+        <div>
+            <label asp-for="Nota">Nota</label>
+            <input asp-for="Nota" type="text" required />
+        </div>
+        <div>
+            <label asp-for="Comentario">Comentário</label>
+            <input asp-for="Comentario" type="text" />
+        </div>
+        <div>
+            <label asp-for="Preco">Preço</label>
+            <input asp-for="Preco" type="text" />
+        </div>
+        <div>
+            <label asp-for="Desenvolvedor">Desenvolvedor</label>
+            <input asp-for="Desenvolvedor" type="text" />
+        </div>
+        <div>
+            <label asp-for="Plataforma">Plataforma</label>
+            <input asp-for="Plataforma" type="text" />
+        </div>
+        <div>
+            <label asp-for="Idioma">Idioma</label>
+            <input asp-for="Idioma" type="text" />
+        </div>
+        <div>
+            <label asp-for="TamanhoGB">Tamanho (GB)</label>
+            <input asp-for="TamanhoGB" type="text" />
+        </div>
+            <button type="submit">Salvar</button>
+
+    </form>
+    
+
+    <a asp-controller="Jogo" asp-action="Index">Voltar</a>
+</body>
